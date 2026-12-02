@@ -40,3 +40,4 @@ jobs:
           name: BuscaVagasInteligente-APK
           path: unpacked/BuscaVagasInteligente/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+          # Nova tentativa de compilacao
